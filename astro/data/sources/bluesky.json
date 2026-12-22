@@ -1,5 +1,21 @@
 [
   {
+    "id": "bluesky:3n5abfcccls2u",
+    "type": "bluesky",
+    "timestamp": "2026-12-22T04:59:23.788Z",
+    "title": "What if quantum entanglement is not evidence of a deeper ...",
+    "summary": "What if quantum entanglement is not evidence of a deeper systemic nature, but is instead a variable some Being forgot to reset in the iteration loop.\n\nBug filed: Electron spin-pairs never reset unt...",
+    "url": "https://bsky.app/profile/chase523.bsky.social/post/3n5abfcccls2u",
+    "embed_uri": "at://did:plc:7whslkj667kgto2x246o4stl/app.bsky.feed.post/3n5abfcccls2u",
+    "embed_cid": "bafyreida7jrvxtrihmxxxyrpkd6do4ss33ewu35atejbto6g23atlo4nc4",
+    "content_html": "<p>What if quantum entanglement is not evidence of a deeper systemic nature, but is instead a variable some Being forgot to reset in the iteration loop.<br><br>Bug filed: Electron spin-pairs never reset until disturbed by outside field<br><br>Solution: Appropriately reset the var and use a memory safe language.</p>",
+    "metadata": {
+      "likes": 1,
+      "reposts": 0,
+      "replies": 0
+    }
+  },
+  {
     "id": "bluesky:3n4zs666ghs2v",
     "type": "bluesky",
     "timestamp": "2026-12-19T15:11:00.030Z",
